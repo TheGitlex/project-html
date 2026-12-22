@@ -6,289 +6,295 @@
     <title>Lexify</title>
     <link rel="icon" href="logo2.png" />
     <link rel="stylesheet" href="index.css" />
-    <link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
   </head>
   <body>
-   
-<nav id="navbar">
-
-    <div class="nav-brand">
+    <nav id="navbar">
+      <div class="nav-brand">
         <img id="logo" height="60" alt="" src="logo.png" />
         <a class="nav-title" href="index.html">LEXIFY</a>
-    </div>
+      </div>
 
-    <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle menu">
+      <button
+        class="menu-toggle"
+        onclick="toggleMenu()"
+        aria-label="Toggle menu"
+      >
         <i class="fa-solid fa-bars"></i>
-    </button>
+      </button>
 
-    <ul id="navLinks">
-
+      <ul id="navLinks">
         <li>
-            <a href="index.html" onclick="closeMenu()" class="nav-link">
-                <i class="fa-solid fa-house"></i>
-                <span>Home</span>
-            </a>
+          <a href="index.html" onclick="closeMenu()" class="nav-link">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+          </a>
         </li>
 
         <li>
-            <a href="mp3/mp3.html" onclick="closeMenu()" class="nav-link">
-                <i class="fa-solid fa-music"></i>
-                <span>MP3</span>
-            </a>
+          <a href="mp3/mp3.html" onclick="closeMenu()" class="nav-link">
+            <i class="fa-solid fa-music"></i>
+            <span>MP3</span>
+          </a>
         </li>
 
         <li>
-            <a href="leaderboards.html" onclick="closeMenu()" class="nav-link">
-                <i class="fa-solid fa-ranking-star"></i>
-                <span>Leaderboards</span>
-            </a>
+          <a href="leaderboards.html" onclick="closeMenu()" class="nav-link">
+            <i class="fa-solid fa-ranking-star"></i>
+            <span>Leaderboards</span>
+          </a>
         </li>
 
         <li>
-            <button id="downloadBtn" onclick="closeMenu(); openPopup()">
-                <i class="fa-solid fa-download"></i>
-                <span>Download</span>
-            </button>
+          <button
+            id="downloadBtn"
+            onclick="
+              closeMenu();
+              openPopup();
+            "
+          >
+            <i class="fa-solid fa-download"></i>
+            <span>Download</span>
+          </button>
         </li>
+      </ul>
+    </nav>
 
-    </ul>
+    <div class="popup" id="popup" onclick="closePopup()">
+      <div class="popup-content" onclick="closePopup()">
+        <!-- <span class="close" onclick="closePopup()">&times;</span> -->
+        <div class="embed-container">
+          <iframe
+            frameborder="0"
+            src="https://itch.io/embed/3571001?linkback=true&amp;border_width=5&amp;bg_color=00073e&amp;fg_color=eeeeee&amp;link_color=0094bc&amp;border_color=003280"
+            width="560"
+            height="175"
+            ><a href="https://lexifyco.itch.io/lexify-2"
+              >Lexify 2 by LexifyCo</a
+            ></iframe
+          >
+        </div>
 
-</nav>
-
-
-<div class="popup" id="popup" onclick="closePopup()">
-  <div class="popup-content" onclick="closePopup()">
-    <!-- <span class="close" onclick="closePopup()">&times;</span> -->
-    <div class="embed-container">
-      <iframe
-        frameborder="0"
-        src="https://itch.io/embed/3571001?linkback=true&amp;border_width=5&amp;bg_color=00073e&amp;fg_color=eeeeee&amp;link_color=0094bc&amp;border_color=003280"
-        width="560"
-        height="175"
-        ><a href="https://lexifyco.itch.io/lexify-2"
-          >Lexify 2 by LexifyCo</a
-        ></iframe
-      >
+        <div class="embed-container">
+          <iframe
+            frameborder="0"
+            src="https://itch.io/embed/3954172?border_width=3&amp;bg_color=000414&amp;fg_color=25dfff&amp;link_color=5be2fa&amp;border_color=00c6de"
+            width="556"
+            height="171"
+            ><a href="https://lexifyco.itch.io/lexify-3"
+              >Lexify 3 by LexifyCo</a
+            ></iframe
+          >
+        </div>
+      </div>
     </div>
 
-    <div class="embed-container">
-      <iframe
-        frameborder="0"
-        src="https://itch.io/embed/3954172?border_width=3&amp;bg_color=000414&amp;fg_color=25dfff&amp;link_color=5be2fa&amp;border_color=00c6de"
-        width="556"
-        height="171"
-        ><a href="https://lexifyco.itch.io/lexify-3"
-          >Lexify 3 by LexifyCo</a
-        ></iframe
-      >
-    </div>
-  </div>
-</div>
-
-
-
-
-<main class="home">
-
-    <!-- INTRO -->
-    <section class="hero">
+    <main class="home">
+      <!-- INTRO -->
+      <section class="hero">
         <!-- <span class="hero-tag">INDEPENDENT GAME DEVELOPMENT</span> -->
 
         <h1>
-            TWO GAMES.<br>
-            <span>ONE UNIVERSE.</span>
+          TWO GAMES.<br />
+          <span>ONE UNIVERSE.</span>
         </h1>
 
         <p>
-            Welcome to Lexify. Explore unique worlds, listen to awesome songs of many artists and watch fun effects all for $0.00, just vibes!
+          Welcome to Lexify. Explore unique worlds, listen to awesome songs of
+          many artists and watch fun effects all for $0.00, just vibes!
         </p>
 
         <!-- <a href="#games" class="hero-button">EXPLORE GAMES ↓</a> -->
 
         <div class="hero-decoration">LEXIFY</div>
-    </section>
+      </section>
 
-
-    <!-- GAMES -->
-    <section class="games" id="games">
-
+      <!-- GAMES -->
+      <section class="games" id="games">
         <!-- LEXIFY 2 -->
         <article class="game-card game-two">
+          <div
+            class="game-art"
+            onclick="window.location.href = 'lex2.html'"
+            role="link"
+            tabindex="0"
+            onkeydown="
+              if (event.key === 'Enter') window.location.href = 'lex2.html';
+            "
+          >
+            <img src="art2.png" alt="LEXIFY 2 artwork" />
+            <span class="game-number">02</span>
+            <span class="game-status">COMPLETED</span>
+          </div>
 
-            <div class="game-art">
-                <img src="art2.png" alt="LEXIFY 2 artwork">
-                <span class="game-number">02</span>
-                <span class="game-status">COMPLETED</span>
-            </div>
+          <div class="game-info">
+            <span class="game-label">THE "SECOND" EXPERIENCE</span>
 
-            <div class="game-info">
-                <span class="game-label">THE "SECOND" EXPERIENCE</span>
+            <h2>LEXIFY 2</h2>
 
-                <h2>LEXIFY 2</h2>
+            <p>
+              A completed story, packed with over 50 songs and minigames in 5
+              different worlds. Started in 2023 with no experience.
+            </p>
 
-                <p>
-                    A completed story, packed with over 50 songs and minigames in 5 different worlds. Started in 2023 with no experience.
-                </p>
-
-                <a href="https://lexifyco.itch.io/lexify-2"
-                   target="_blank"
-                   class="game-button">
-                    GET ON ITCH.IO ↗
-                </a>
-            </div>
-
+            <a
+              href="https://lexifyco.itch.io/lexify-2"
+              target="_blank"
+              class="game-button"
+            >
+              GET ON ITCH.IO ↗
+            </a>
+          </div>
         </article>
-
 
         <!-- LEXIFY 3 -->
         <article class="game-card game-three">
+          <div class="game-art" 
+          onclick="window.location.href = 'lex3.html'"
+            role="link"
+            tabindex="0"
+            onkeydown="
+              if (event.key === 'Enter') window.location.href = 'lex3.html';
+            "
+          >
+            <img src="art3.png" alt="LEXIFY 3 artwork" />
+            <span class="game-number">03</span>
+            <span class="game-status ongoing">IN DEVELOPMENT</span>
+          </div>
 
-            <div class="game-art">
-                <img src="art3.png" alt="LEXIFY 3 artwork">
-                <span class="game-number">03</span>
-                <span class="game-status ongoing">IN DEVELOPMENT</span>
-            </div>
+          <div class="game-info">
+            <span class="game-label">NEXT CHAPTER</span>
 
-            <div class="game-info">
-                <span class="game-label">NEXT CHAPTER</span>
+            <h2>LEXIFY 3</h2>
 
-                <h2>LEXIFY 3</h2>
+            <p>
+              The upgrade. Everything you loved about Lexify 2, but bigger,
+              better and more fun. New acts, new songs, new minigames and more!
+            </p>
 
-                <p>
-                    The upgrade. Everything you loved about Lexify 2, but bigger, better and more fun. New acts, new songs, new minigames 
-                    and more!
-                </p>
-
-                <a href="https://lexifyco.itch.io/lexify-3"
-                   target="_blank"
-                   class="game-button">
-                    PLAY LATEST BUILD ↗
-                </a>
-            </div>
-
+            <a
+              href="https://lexifyco.itch.io/lexify-3"
+              target="_blank"
+              class="game-button"
+            >
+              PLAY LATEST BUILD ↗
+            </a>
+          </div>
         </article>
+      </section>
 
-    </section>
-
-
-   
-<!-- ABOUT / TECHNOLOGY -->
-<section class="about">
-
-    <div class="about-heading">
-        <span>BEHIND THE GAMES</span>
-        <h2>BUILT FOR FUN.</h2>
-    </div>
-
-    <div class="tech-showcase">
-
-        <!-- LEFT SIDE -->
-        <div class="tech-side tech-left">
-
-            <div class="tech-point">
-                <i class="fa-solid fa-code"></i>
-                <div>
-                    <h3>C# PROGRAMMING</h3>
-                    <p>Custom systems and gameplay mechanics.</p>
-                </div>
-            </div>
-
-            <div class="tech-point">
-                <i class="fa-solid fa-gamepad"></i>
-                <div>
-                    <h3>GAME DEVELOPMENT</h3>
-                    <p>Interactive experiences built from scratch.</p>
-                </div>
-            </div>
-
+      <!-- ABOUT / TECHNOLOGY -->
+      <section class="about">
+        <div class="about-heading">
+          <span>BEHIND THE GAMES</span>
+          <h2>BUILT FOR FUN.</h2>
         </div>
 
+        <div class="tech-showcase">
+          <!-- LEFT SIDE -->
+          <div class="tech-side tech-left">
+            <div class="tech-point">
+              <i class="fa-solid fa-code"></i>
+              <div>
+                <h3>C# PROGRAMMING</h3>
+                <p>Custom systems and gameplay mechanics.</p>
+              </div>
+            </div>
 
-        <!-- CENTER -->
-        <div class="unity-center">
+            <div class="tech-point">
+              <i class="fa-solid fa-gamepad"></i>
+              <div>
+                <h3>GAME DEVELOPMENT</h3>
+                <p>Interactive experiences built from scratch.</p>
+              </div>
+            </div>
+          </div>
 
+          <!-- CENTER -->
+          <div class="unity-center">
             <div class="unity-glow"></div>
 
             <div class="unity-logo">
-                <i class="fa-brands fa-unity"></i>
+              <i class="fa-brands fa-unity"></i>
             </div>
 
             <h2>UNITY</h2>
             <span>POWERING LEXIFY</span>
+          </div>
 
-        </div>
-
-
-        <!-- RIGHT SIDE -->
-        <div class="tech-side tech-right">
-
+          <!-- RIGHT SIDE -->
+          <div class="tech-side tech-right">
             <div class="tech-point">
-                <i class="fa-solid fa-lightbulb"></i>
-                <div>
-                    <h3>INDEPENDENT</h3>
-                    <p>Created as an independent game project.</p>
-                </div>
+              <i class="fa-solid fa-lightbulb"></i>
+              <div>
+                <h3>INDEPENDENT</h3>
+                <p>Created as an independent game project.</p>
+              </div>
             </div>
 
             <div class="tech-point">
-                <i class="fa-solid fa-puzzle-piece"></i>
-                <div>
-                    <h3>CUSTOM EXPERIENCES</h3>
-                    <p>Unique ideas, minigames and features.</p>
-                </div>
+              <i class="fa-solid fa-puzzle-piece"></i>
+              <div>
+                <h3>CUSTOM EXPERIENCES</h3>
+                <p>Unique ideas, minigames and features.</p>
+              </div>
             </div>
-
+          </div>
         </div>
 
-    </div>
+        <div class="socials">
+          <span class="socials-label">FOLLOW THE PROJECT</span>
 
+          <div class="social-links">
+            <a
+              href="https://www.tiktok.com/@lexifytheplaylist"
+              target="_blank"
+              class="social-link tiktok"
+            >
+              <i class="fa-brands fa-tiktok"></i>
+              <span>TikTok</span>
+            </a>
 
-    
-<div class="socials">
+            <a
+              href="https://www.instagram.com/alex.iliev111/"
+              target="_blank"
+              class="social-link instagram"
+            >
+              <i class="fa-brands fa-instagram"></i>
+              <span>Instagram</span>
+            </a>
 
-    <span class="socials-label">FOLLOW THE PROJECT</span>
+            <a
+              href="https://www.youtube.com/@alexiliev111"
+              target="_blank"
+              class="social-link youtube"
+            >
+              <i class="fa-brands fa-youtube"></i>
+              <span>YouTube</span>
+            </a>
 
-    <div class="social-links">
+            <a
+              href="https://lexifyco.itch.io/"
+              target="_blank"
+              class="social-link itch"
+            >
+              <i class="fa-brands fa-itch-io"></i>
+              <span>itch.io</span>
+            </a>
+          </div>
+        </div>
+      </section>
 
-        <a href="https://www.tiktok.com/@lexifytheplaylist" target="_blank" class="social-link tiktok">
-            <i class="fa-brands fa-tiktok"></i>
-            <span>TikTok</span>
-        </a>
-
-        <a href="https://www.instagram.com/alex.iliev111/" target="_blank" class="social-link instagram">
-            <i class="fa-brands fa-instagram"></i>
-            <span>Instagram</span>
-        </a>
-
-        <a href="https://www.youtube.com/@alexiliev111" target="_blank" class="social-link youtube">
-            <i class="fa-brands fa-youtube"></i>
-            <span>YouTube</span>
-        </a>
-
-        <a href="https://lexifyco.itch.io/" target="_blank" class="social-link itch">
-            <i class="fa-brands fa-itch-io"></i>
-            <span>itch.io</span>
-        </a>
-
-    </div>
-
-</div>
-
-
-</section>
-
-
-
-    <!-- FOOTER -->
-    <footer class="home-footer">
+      <!-- FOOTER -->
+      <footer class="home-footer">
         <span>LEXIFY®</span>
         <span>MADE WITH PASSION.</span>
-    </footer>
+      </footer>
+    </main>
 
-</main>
-
-    
     <script src="index.js"></script>
   </body>
 </html>

@@ -1,0 +1,615 @@
+
+/* =========================================
+   LEXIFY 2 - COMPLETE STYLESHEET
+========================================= */
+
+/* PAGE */
+
+.game-page {
+    --main-cyan: #00e5ff;
+    --epic-yellow: #ffdf45;
+    --og-green: #53ed7b;
+    --lava-orange: #ff702e;
+    --trials-blue: #39c5ff;
+    --trials-purple: #a45bff;
+
+    background: var(--bg-color, rgb(19, 19, 19));
+    color: var(--text-color, white);
+    min-height: 100vh;
+    padding: 28px 8% 65px;
+    box-sizing: border-box;
+}
+
+.game-page * {
+    box-sizing: border-box;
+}
+
+/* BREADCRUMB */
+
+.game-breadcrumb {
+    color: #777;
+    font-size: 12px;
+    margin-bottom: 14px;
+}
+
+.game-breadcrumb a {
+    color: var(--accent-color, aqua);
+    text-decoration: none;
+}
+
+.game-breadcrumb span {
+    margin-left: 5px;
+}
+
+/* TITLE */
+
+.game-title {
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: 900;
+    margin: 0 0 20px;
+    letter-spacing: -1px;
+}
+
+/* MAIN LAYOUT */
+
+.game-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 300px;
+    gap: 24px;
+    align-items: start;
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+.game-main {
+    min-width: 0;
+}
+
+/* =========================================
+   GALLERY
+========================================= */
+
+.game-gallery {
+    background: #101820;
+    border: 1px solid rgba(255,255,255,.1);
+    padding: 8px;
+    width: 100%;
+}
+
+.gallery-main {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #080d12;
+    overflow: hidden;
+}
+
+.gallery-main img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.gallery-thumbnails {
+    display: flex;
+    gap: 7px;
+    margin-top: 8px;
+    overflow-x: auto;
+}
+
+.gallery-thumb {
+    width: 90px;
+    height: 52px;
+    padding: 0;
+    flex-shrink: 0;
+    border: 2px solid transparent;
+    background: #080d12;
+    cursor: pointer;
+    opacity: .65;
+    transition: opacity .2s, border-color .2s;
+}
+
+.gallery-thumb:hover {
+    opacity: .9;
+}
+
+.gallery-thumb.active {
+    border-color: var(--accent-color, aqua);
+    opacity: 1;
+}
+
+.gallery-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.game-description {
+    padding: 23px 0;
+    border-bottom: 1px solid #333;
+}
+
+.game-description h2 {
+    font-size: 19px;
+    margin: 0 0 10px;
+}
+
+.game-description p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.7;
+    max-width: 700px;
+    margin: 0;
+}
+
+/* =========================================
+   WORLDS
+========================================= */
+
+.game-worlds {
+    padding: 25px 0;
+}
+
+.game-worlds .section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #333;
+    padding-bottom: 12px;
+    margin-bottom: 13px;
+}
+
+.game-worlds .section-heading h2 {
+    font-size: 19px;
+    font-weight: 900;
+    margin: 0;
+    letter-spacing: .5px;
+}
+
+.game-worlds .section-heading span {
+    display: none;
+}
+
+.world-list {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.world-item {
+    --world-color: #00e5ff;
+    --world-glow: rgba(0, 229, 255, .13);
+    --world-gradient: linear-gradient(110deg, #073b49, #111b26 75%);
+
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    min-height: 88px;
+    padding: 10px 16px 10px 10px;
+    overflow: hidden;
+
+    background: var(--world-gradient);
+    border: 1px solid color-mix(in srgb, var(--world-color) 30%, transparent);
+    border-left: 3px solid var(--world-color);
+
+    transition: transform .2s ease, border-color .2s ease,
+                box-shadow .2s ease;
+}
+
+.world-item::after {
+    content: "";
+    position: absolute;
+    width: 170px;
+    height: 170px;
+    right: -85px;
+    top: -85px;
+    background: var(--world-glow);
+    filter: blur(45px);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.world-item:hover {
+    transform: translateX(3px);
+    border-color: var(--world-color);
+    box-shadow: 0 0 16px var(--world-glow);
+}
+
+/* WORLD IMAGES */
+
+.world-image {
+    position: relative;
+    z-index: 1;
+    width: 120px;
+    height: 67px;
+    flex-shrink: 0;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,.13);
+    border-radius: 3px;
+    background: rgba(0,0,0,.25);
+}
+
+.world-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .3s ease;
+}
+
+.world-item:hover .world-image img {
+    transform: scale(1.06);
+}
+
+/* WORLD TEXT */
+
+.world-info {
+    position: relative;
+    z-index: 1;
+    flex: 1;
+    min-width: 0;
+}
+
+.world-label {
+    display: block;
+    color: var(--world-color);
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 1.7px;
+    margin-bottom: 3px;
+}
+
+.world-info h3 {
+    color: white;
+    font-size: 19px;
+    font-weight: 900;
+    letter-spacing: .5px;
+    margin: 0 0 3px;
+}
+
+.world-info p {
+    color: rgba(255,255,255,.65);
+    font-size: 11px;
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* WORLD NUMBERS */
+
+.world-number {
+    position: relative;
+    z-index: 1;
+    color: var(--world-color);
+    font-size: 25px;
+    font-weight: 900;
+    opacity: .75;
+    letter-spacing: -1px;
+}
+
+/* MAIN - CYAN */
+
+.world-main {
+    --world-color: #00e5ff;
+    --world-glow: rgba(0, 229, 255, .16);
+    --world-gradient: linear-gradient(
+        110deg,
+        #064653 0%,
+        #10313e 40%,
+        #111b26 100%
+    );
+}
+
+/* EPIC - YELLOW */
+
+.world-epic {
+    --world-color: #ffdf45;
+    --world-glow: rgba(255, 215, 50, .16);
+    --world-gradient: linear-gradient(
+        110deg,
+        #57400a 0%,
+        #342b18 40%,
+        #191713 100%
+    );
+}
+
+/* OG - GREEN */
+
+.world-og {
+    --world-color: #53ed7b;
+    --world-glow: rgba(60, 235, 110, .16);
+    --world-gradient: linear-gradient(
+        110deg,
+        #10492a 0%,
+        #193321 40%,
+        #111b16 100%
+    );
+}
+
+/* LAVA - HOT ORANGE / MOLTEN RED */
+
+.world-lava {
+    --world-color: #ff9a38;
+    --world-glow: rgba(255, 75, 15, .25);
+    --world-gradient: linear-gradient(
+        110deg,
+        #8c260e 0%,
+        #64220e 28%,
+        #3d1c15 60%,
+        #1b1716 100%
+    );
+}
+
+.world-lava .world-label,
+.world-lava .world-number {
+    color: #ffad45;
+}
+
+/* TRIALS - SPIRIT BLUE / PURPLE */
+
+.world-trials {
+    --world-color: #65d8ff;
+    --world-glow: rgba(102, 75, 255, .25);
+    --world-gradient: linear-gradient(
+        110deg,
+        #123e70 0%,
+        #253a78 32%,
+        #42256e 70%,
+        #1b1735 100%
+    );
+}
+
+.world-trials .world-info h3 {
+    background: linear-gradient(90deg, #65e4ff, #a77aff);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+.game-sidebar {
+    background: #202020;
+    border: 1px solid rgba(255,255,255,.1);
+    padding: 16px;
+    min-width: 0;
+    width: 100%;
+}
+
+.sidebar-cover {
+    width: 100%;
+    display: block;
+    height: auto;
+    object-fit: cover;
+}
+
+.sidebar-summary {
+    color: #bbb;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 14px 0;
+}
+
+/* COMPLETED STATUS */
+
+.lex2-completion-status {
+    background: rgba(65, 190, 105, .13);
+    border: 1px solid rgba(65, 190, 105, .35);
+    padding: 10px;
+    margin-bottom: 8px;
+}
+
+.lex2-completion-status span {
+    color: #55db80;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+/* GAME DETAILS */
+
+.game-detail {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 0;
+    border-top: 1px solid #383838;
+    font-size: 13px;
+}
+
+.game-detail > span {
+    color: #888;
+}
+
+.game-detail strong {
+    text-align: right;
+}
+
+.platform-icons {
+    display: flex;
+    gap: 12px;
+    font-size: 21px;
+}
+
+.platform-icons i {
+    color: #ddd;
+    transition: color .2s;
+}
+
+.platform-icons i:hover {
+    color: var(--accent-color, aqua);
+}
+
+/* DOWNLOAD BUTTON */
+
+.game-download {
+    display: block;
+    padding: 13px;
+    margin-top: 15px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 13px;
+    color: #111;
+    background: var(--accent-color, aqua);
+    transition: .2s;
+}
+
+.game-download:hover {
+    filter: brightness(1.15);
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1050px) {
+    .game-page {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .game-layout {
+        grid-template-columns: minmax(0, 1fr) 270px;
+        gap: 18px;
+    }
+}
+
+@media (max-width: 750px) {
+    .game-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .game-sidebar {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .gallery-main {
+        max-height: none;
+    }
+}
+
+@media (max-width: 600px) {
+    .world-item {
+        gap: 11px;
+        min-height: 78px;
+        padding: 9px;
+    }
+
+    .world-image {
+        width: 95px;
+        height: 58px;
+    }
+
+    .world-info h3 {
+        font-size: 17px;
+    }
+
+    .world-info p {
+        font-size: 10px;
+    }
+
+    .world-number {
+        font-size: 21px;
+    }
+}
+
+@media (max-width: 400px) {
+    .game-page {
+        padding-left: 4%;
+        padding-right: 4%;
+    }
+
+    .world-image {
+        width: 78px;
+        height: 52px;
+    }
+
+    .world-number {
+        font-size: 18px;
+    }
+
+    .gallery-thumb {
+        width: 80px;
+        height: 48px;
+    }
+}
+/* =========================================
+   ATMOSPHERIC PAGE BACKGROUND
+========================================= */
+
+.game-page {
+    position: relative;
+    isolation: isolate;
+    background:
+        radial-gradient(
+            ellipse at 12% 12%,
+            rgba(0, 190, 220, 0.10) 0%,
+            transparent 38%
+        ),
+        radial-gradient(
+            ellipse at 90% 42%,
+            rgba(105, 55, 190, 0.09) 0%,
+            transparent 40%
+        ),
+        radial-gradient(
+            ellipse at 45% 95%,
+            rgba(0, 120, 160, 0.07) 0%,
+            transparent 42%
+        ),
+        #131313;
+}
+
+/* Subtle background grid */
+.game-page::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+
+    background-image:
+        linear-gradient(rgba(255,255,255,.018) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.018) 1px, transparent 1px);
+
+    background-size: 45px 45px;
+
+    mask-image: linear-gradient(
+        to bottom,
+        rgba(0,0,0,.7),
+        transparent 85%
+    );
+}
+
+/* Soft ambient light behind the content */
+.game-page::after {
+    content: "";
+    position: absolute;
+    top: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 75%;
+    height: 500px;
+    z-index: -1;
+    pointer-events: none;
+
+    background: radial-gradient(
+        ellipse,
+        rgba(0, 190, 220, .045),
+        transparent 70%
+    );
+
+    filter: blur(35px);
+}

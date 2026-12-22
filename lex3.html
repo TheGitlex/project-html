@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>LEXIFY 3 | LEXIFY</title>
+
+    <link rel="icon" type="image/png" href="logo2.png" />
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="lex3.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <nav id="navbar">
+      <div class="nav-brand">
+        <img id="logo" height="60" alt="" src="logo.png" />
+        <a class="nav-title" href="index.html">LEXIFY</a>
+      </div>
+
+      <button
+        class="menu-toggle"
+        onclick="toggleMenu()"
+        aria-label="Toggle menu"
+      >
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul id="navLinks">
+        <li>
+          <a href="index.html" onclick="closeMenu()" class="nav-link">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="mp3/mp3.html" onclick="closeMenu()" class="nav-link">
+            <i class="fa-solid fa-music"></i>
+            <span>MP3</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="leaderboards.html" onclick="closeMenu()" class="nav-link">
+            <i class="fa-solid fa-ranking-star"></i>
+            <span>Leaderboards</span>
+          </a>
+        </li>
+
+        <li>
+          <button
+            id="downloadBtn"
+            onclick="
+              closeMenu();
+              openPopup();
+            "
+          >
+            <i class="fa-solid fa-download"></i>
+            <span>Download</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- DOWNLOAD POPUP -->
+
+    <div class="popup" id="popup" onclick="closePopup()">
+      <div class="popup-content" onclick="closePopup()">
+        <!-- <span class="close" onclick="closePopup()">&times;</span> -->
+        <div class="embed-container">
+          <iframe
+            frameborder="0"
+            src="https://itch.io/embed/3571001?linkback=true&amp;border_width=5&amp;bg_color=00073e&amp;fg_color=eeeeee&amp;link_color=0094bc&amp;border_color=003280"
+            width="560"
+            height="175"
+            ><a href="https://lexifyco.itch.io/lexify-2"
+              >Lexify 2 by LexifyCo</a
+            ></iframe
+          >
+        </div>
+
+        <div class="embed-container">
+          <iframe
+            frameborder="0"
+            src="https://itch.io/embed/3954172?border_width=3&amp;bg_color=000414&amp;fg_color=25dfff&amp;link_color=5be2fa&amp;border_color=00c6de"
+            width="556"
+            height="171"
+            ><a href="https://lexifyco.itch.io/lexify-3"
+              >Lexify 3 by LexifyCo</a
+            ></iframe
+          >
+        </div>
+      </div>
+    </div>
+
+    <main class="game3-page">
+      <div class="game3-breadcrumb">
+        <a href="index.html">LEXIFY</a> / <span>GAMES</span> /
+        <span>LEXIFY 3</span>
+      </div>
+
+      <div class="game3-heading">
+        <div>
+          <span class="game3-edition">THE NEXT GENERATION</span>
+          <h1 class="game3-title">LEXIFY 3</h1>
+          <p class="game3-subtitle">A new chapter. A new experience.</p>
+        </div>
+      </div>
+
+      <section class="game3-layout">
+        <div class="game3-main">
+          <!-- SCREENSHOT GALLERY -->
+
+          <div class="game3-gallery">
+            <div class="game3-gallery-main">
+              <img
+                id="gallery3-image"
+                src="lex3sc.png"
+                alt="LEXIFY 3 preview"
+              />
+
+              <div class="gallery3-overlay">
+                <!-- <span></span>
+                <span>01 / 02</span> -->
+              </div>
+            </div>
+
+            <div class="game3-thumbnails">
+              <button
+                class="game3-thumb active"
+                onclick="changeGallery3Image(this, 'lex3sc.png')"
+              >
+                <img src="lex3sc.png" alt="LEXIFY 3 screenshot" />
+              </button>
+
+              <button
+                class="game3-thumb"
+                onclick="changeGallery3Image(this, 'lex3sc2.png')"
+              >
+                <img src="lex3sc2.png" alt="LEXIFY 3 screenshot" />
+              </button>
+            </div>
+          </div>
+
+          <!-- DESCRIPTION -->
+
+          <div class="game3-description">
+            <span class="game3-section-label">INTRODUCING</span>
+            <h2>ABOUT LEXIFY 3</h2>
+
+            <p>
+              A modernised take on the LEXIFY experience. Jump into a new act,
+              discover new challenges and experience the next generation of
+              LEXIFY.
+            </p>
+          </div>
+
+          <!-- ACTS -->
+
+          <section class="game3-worlds">
+            <div class="game3-section-heading">
+              <div>
+                <span class="game3-section-label"
+                  >YOUR JOURNEY STARTS HERE</span
+                >
+                <h2>EXPLORE THE ACTS</h2>
+              </div>
+
+              <span class="game3-world-count">01 AVAILABLE</span>
+            </div>
+
+            <div class="game3-world-list">
+              <!-- ACT 01 -->
+
+              <div class="game3-world game3-world-main">
+                <div class="game3-world-image">
+                  <img src="lex3sc.png" alt="LEXIFY 3 Act 1" />
+                </div>
+
+                <div class="game3-world-info">
+                  <span class="game3-world-label">ACT 01</span>
+                  <h3>The MP3</h3>
+                  <p>Enter the new renovated mp3 world.</p>
+                </div>
+
+                <span class="game3-world-number">01</span>
+              </div>
+
+              <!-- ACT 02 -->
+
+              <div class="game3-world game3-world-coming">
+                <div class="game3-coming-image">
+                  <i class="fa-solid fa-lock"></i>
+                </div>
+
+                <div class="game3-world-info">
+                  <span class="game3-world-label">ACT 02</span>
+                  <h3>The ???</h3>
+                  <p>The next chapter is in development.</p>
+                </div>
+
+                <span class="game3-world-number">02</span>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- RIGHT GAME INFORMATION -->
+
+        <aside class="game3-sidebar">
+          <img class="game3-cover" src="art3.png" alt="LEXIFY 3 artwork" />
+
+          <div class="game3-sidebar-content">
+            <h2>LEXIFY 3</h2>
+
+            <p class="game3-sidebar-summary">
+              The next evolution of LEXIFY. A more modern experience awaits.
+            </p>
+
+            <div class="game3-status">
+              <span class="game3-status-dot"></span>
+              <strong>IN DEVELOPMENT</strong>
+            </div>
+
+            <div class="game3-detail">
+              <span>VERSION</span>
+              <strong>1.1</strong>
+            </div>
+
+            <div class="game3-detail">
+              <span>PLATFORMS</span>
+              <strong class="game3-platforms">
+                <i class="fa-brands fa-windows" title="Windows"></i>
+                <i class="fa-brands fa-android" title="Android"></i>
+              </strong>
+            </div>
+
+            <div class="game3-detail">
+              <span>DEVELOPER</span>
+              <strong>LEXIFYCO</strong>
+            </div>
+
+            <a
+              href="https://lexifyco.itch.io/lexify-3"
+              class="game3-download"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fa-solid fa-download"></i>
+              DOWNLOAD
+            </a>
+          </div>
+        </aside>
+      </section>
+
+
+      
+    </main>
+
+
+
+
+    <script>
+      function changeGallery3Image(button, image) {
+        document.getElementById("gallery3-image").src = image;
+
+        document.querySelectorAll(".game3-thumb").forEach((thumb) => {
+          thumb.classList.remove("active");
+        });
+
+        button.classList.add("active");
+      }
+    </script>
+
+    <script src="index.js"></script>
+  </body>
+</html>

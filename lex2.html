@@ -1,0 +1,305 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LEXIFY 2 | LEXIFY</title>
+
+    <link rel="icon" type="image/png" href="logo2.png">
+
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="lex2.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+<nav id="navbar">
+
+    <div class="nav-brand">
+        <img id="logo" height="60" alt="" src="logo.png">
+        <a class="nav-title" href="index.html">LEXIFY</a>
+    </div>
+
+    <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle menu">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <ul id="navLinks">
+
+        <li>
+            <a href="index.html" onclick="closeMenu()" class="nav-link">
+                <i class="fa-solid fa-house"></i>
+                <span>Home</span>
+            </a>
+        </li>
+
+        <li>
+            <a href="mp3/mp3.html" onclick="closeMenu()" class="nav-link">
+                <i class="fa-solid fa-music"></i>
+                <span>MP3</span>
+            </a>
+        </li>
+
+        <li>
+            <a href="leaderboards.html" onclick="closeMenu()" class="nav-link">
+                <i class="fa-solid fa-ranking-star"></i>
+                <span>Leaderboards</span>
+            </a>
+        </li>
+
+        <li>
+            <button id="downloadBtn" onclick="closeMenu(); openPopup()">
+                <i class="fa-solid fa-download"></i>
+                <span>Download</span>
+            </button>
+        </li>
+
+    </ul>
+
+</nav>
+
+ <div class="popup" id="popup" onclick="closePopup()">
+      <div class="popup-content" onclick="closePopup()">
+        <!-- <span class="close" onclick="closePopup()">&times;</span> -->
+        <div class="embed-container">
+          <iframe
+            frameborder="0"
+            src="https://itch.io/embed/3571001?linkback=true&amp;border_width=5&amp;bg_color=00073e&amp;fg_color=eeeeee&amp;link_color=0094bc&amp;border_color=003280"
+            width="560"
+            height="175"
+            ><a href="https://lexifyco.itch.io/lexify-2"
+              >Lexify 2 by LexifyCo</a
+            ></iframe
+          >
+        </div>
+
+        <div class="embed-container">
+          <iframe
+            frameborder="0"
+            src="https://itch.io/embed/3954172?border_width=3&amp;bg_color=000414&amp;fg_color=25dfff&amp;link_color=5be2fa&amp;border_color=00c6de"
+            width="556"
+            height="171"
+            ><a href="https://lexifyco.itch.io/lexify-3"
+              >Lexify 3 by LexifyCo</a
+            ></iframe
+          >
+        </div>
+      </div>
+    </div>
+
+
+<main class="game-page">
+
+    <div class="game-breadcrumb">
+        <a href="index.html">LEXIFY</a> /
+        <span>GAMES</span> /
+        <span>LEXIFY 2</span>
+    </div>
+
+    <h1 class="game-title">LEXIFY 2</h1>
+
+
+    <section class="game-layout">
+
+        <div class="game-main">
+
+            <!-- GAME SCREENSHOT SLIDESHOW -->
+
+            <div class="game-gallery">
+
+                <div class="gallery-main">
+                    <img id="gallery-image" src="lexx2sc.png" alt="LEXIFY 2 preview">
+                </div>
+
+                <div class="gallery-thumbnails">
+
+                    <button class="gallery-thumb active"
+                        onclick="changeGalleryImage(this, 'lexx2sc.png')">
+                        <img src="lexx2sc.png" alt="LEXIFY 2 artwork">
+                    </button>
+                    <button class="gallery-thumb"
+                        onclick="changeGalleryImage(this, 'lexepicsc.png')">
+                        <img src="lexepicsc.png" alt="LEXIFY 2 screenshot 1">
+                    </button>
+
+                    <button class="gallery-thumb"
+                        onclick="changeGalleryImage(this, 'lex1sc.png')">
+                        <img src="lex1sc.png" alt="LEXIFY 2 screenshot 1">
+                    </button>
+
+                    <button class="gallery-thumb"
+                        onclick="changeGalleryImage(this, 'lavasc.png')">
+                        <img src="lavasc.png" alt="LEXIFY 2 screenshot 2">
+                    </button>
+
+                    <button class="gallery-thumb"
+                        onclick="changeGalleryImage(this, 'trialssc.png')">
+                        <img src="trialssc.png" alt="LEXIFY 2 screenshot 3">
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- DESCRIPTION -->
+
+            <div class="game-description">
+
+                <h2>ABOUT LEXIFY 2</h2>
+
+                <p>
+                   Too many songs. Too many minigames. Hop in.
+                </p>
+
+            </div>
+
+
+            <!-- WORLDS -->
+
+            
+<section class="game-worlds">
+
+    <div class="section-heading">
+        <h2>EXPLORE THE WORLDS</h2>
+        <span>5 WORLDS</span>
+    </div>
+
+    <div class="world-list">
+
+        <div class="world-item world-main">
+            <div class="world-image">
+                <img src="lexx2sc.png" alt="MAIN world">
+            </div>
+            <div class="world-info">
+                <span class="world-label">WORLD 01</span>
+                <h3>MAIN</h3>
+                <p>The playlist.</p>
+            </div>
+            <span class="world-number">01</span>
+        </div>
+
+        <div class="world-item world-epic">
+            <div class="world-image">
+                <img src="lexepicsc.png" alt="EPIC world">
+            </div>
+            <div class="world-info">
+                <span class="world-label">WORLD 02</span>
+                <h3>EPIC</h3>
+                <p>A different world.</p>
+            </div>
+            <span class="world-number">02</span>
+        </div>
+
+        <div class="world-item world-og">
+            <div class="world-image">
+                <img src="lex1sc.png" alt="OG world">
+            </div>
+            <div class="world-info">
+                <span class="world-label">WORLD 03</span>
+                <h3>OG</h3>
+                <p>Back to the roots.</p>
+            </div>
+            <span class="world-number">03</span>
+        </div>
+
+        <div class="world-item world-lava">
+            <div class="world-image">
+                <img src="lavasc.png" alt="LAVA world">
+            </div>
+            <div class="world-info">
+                <span class="world-label">WORLD 04</span>
+                <h3>LAVA</h3>
+                <p>A dangerous world.</p>
+            </div>
+            <span class="world-number">04</span>
+        </div>
+
+        <div class="world-item world-trials">
+            <div class="world-image">
+                <img src="trialssc.png" alt="TRIALS world">
+            </div>
+            <div class="world-info">
+                <span class="world-label">WORLD 05</span>
+                <h3>TRIALS</h3>
+                <p>Show everything you've learned.</p>
+            </div>
+            <span class="world-number">05</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+        </div>
+
+
+        <!-- RIGHT GAME INFORMATION -->
+
+        <aside class="game-sidebar">
+
+            <img class="sidebar-cover" src="art2.png" alt="LEXIFY 2">
+
+            <p class="sidebar-summary">
+            Time to jam.
+            </p>
+
+
+            <div class="lex2-completion-status">
+                <span>COMPLETED</span>
+            </div>
+
+
+            <div class="game-detail">
+                <span>PLATFORMS</span>
+
+                <strong class="platform-icons">
+                    <i class="fa-brands fa-windows" title="Windows"></i>
+                    <i class="fa-brands fa-android" title="Android"></i>
+                </strong>
+            </div>
+
+
+            <div class="game-detail">
+                <span>DEVELOPER</span>
+                <strong>LEXIFYCO</strong>
+            </div>
+
+
+            <a href="https://lexifyco.itch.io/lexify-2" class="game-download" target="_blank">
+                <i class="fa-solid fa-download"></i>
+                DOWNLOAD
+            </a>
+
+        </aside>
+
+    </section>
+
+</main>
+
+
+<script>
+
+    function changeGalleryImage(button, image) {
+
+        document.getElementById("gallery-image").src = image;
+
+        document.querySelectorAll(".gallery-thumb").forEach(thumb => {
+            thumb.classList.remove("active");
+        });
+
+        button.classList.add("active");
+
+    }
+
+</script>
+
+ <script src="index.js"></script>
+
+</body>
+</html>

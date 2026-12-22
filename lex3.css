@@ -1,0 +1,619 @@
+
+/* =========================================
+   LEXIFY 3 - MODERN DESIGN
+========================================= */
+
+/* PAGE */
+
+.game3-page {
+    --lex3-cyan: #008fa8;
+    --lex3-bright: #13c9df;
+    --lex3-light: #68eaff;
+    --lex3-dark: #052d38;
+
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    background:
+        radial-gradient(ellipse at 12% 10%, rgba(0,130,155,.14), transparent 40%),
+        radial-gradient(ellipse at 90% 45%, rgba(0,65,95,.15), transparent 42%),
+        #101416;
+
+    color: white;
+    min-height: 100vh;
+    padding: 28px 8% 65px;
+    box-sizing: border-box;
+}
+
+.game3-page * {
+    box-sizing: border-box;
+}
+
+/* BACKGROUND GRID */
+
+.game3-page::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+
+    background-image:
+        linear-gradient(rgba(40,210,230,.018) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(40,210,230,.018) 1px, transparent 1px);
+
+    background-size: 48px 48px;
+
+    mask-image: linear-gradient(to bottom, black, transparent 85%);
+}
+
+/* BREADCRUMB */
+
+.game3-breadcrumb {
+    color: #78868a;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.game3-breadcrumb a {
+    color: var(--lex3-bright);
+    text-decoration: none;
+}
+
+.game3-breadcrumb span {
+    margin-left: 5px;
+}
+
+/* TITLE */
+
+.game3-heading {
+    display: flex;
+    align-items: flex-end;
+    margin-bottom: 26px;
+}
+
+.game3-edition {
+    color: var(--lex3-bright);
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.game3-title {
+    font-size: clamp(36px, 5vw, 55px);
+    font-weight: 950;
+    letter-spacing: -2px;
+    line-height: 1;
+    margin: 8px 0;
+}
+
+.game3-subtitle {
+    color: #829398;
+    font-size: 14px;
+    margin: 0;
+    letter-spacing: .3px;
+}
+
+/* MAIN LAYOUT */
+
+.game3-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 300px;
+    gap: 24px;
+    align-items: start;
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+.game3-main {
+    min-width: 0;
+}
+
+/* GALLERY */
+
+.game3-gallery {
+    background: #151e21;
+    border: 1px solid rgba(70,200,220,.16);
+    padding: 8px;
+    box-shadow: 0 12px 40px rgba(0,0,0,.2);
+}
+
+.game3-gallery-main {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: #071519;
+}
+
+.game3-gallery-main > img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.gallery3-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 15px 11px;
+    background: linear-gradient(transparent, rgba(0,0,0,.72));
+    color: white;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+    pointer-events: none;
+}
+
+.game3-thumbnails {
+    display: flex;
+    gap: 8px;
+    margin-top: 8px;
+    overflow-x: auto;
+}
+
+.game3-thumb {
+    width: 90px;
+    height: 52px;
+    padding: 0;
+    flex-shrink: 0;
+    overflow: hidden;
+    border: 2px solid transparent;
+    background: #071519;
+    cursor: pointer;
+    opacity: .6;
+    transition: .2s;
+}
+
+.game3-thumb:hover {
+    opacity: .9;
+}
+
+.game3-thumb.active {
+    border-color: var(--lex3-bright);
+    opacity: 1;
+}
+
+.game3-thumb img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+/* DESCRIPTION */
+
+.game3-description {
+    padding: 25px 0;
+    border-bottom: 1px solid rgba(130,190,200,.15);
+}
+
+.game3-section-label {
+    display: block;
+    color: var(--lex3-bright);
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.game3-description h2,
+.game3-section-heading h2 {
+    color: white;
+    font-size: 20px;
+    font-weight: 900;
+    letter-spacing: .3px;
+    margin: 0 0 10px;
+}
+
+.game3-description p {
+    color: #9caaae;
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: 0;
+}
+
+/* ACTS */
+
+.game3-worlds {
+    padding: 26px 0;
+}
+
+.game3-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 15px;
+    border-bottom: 1px solid rgba(130,190,200,.15);
+    padding-bottom: 13px;
+    margin-bottom: 14px;
+}
+
+.game3-section-heading h2 {
+    margin: 0;
+}
+
+.game3-world-count {
+    color: #71878d;
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+.game3-world-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* ACT CARD BASE */
+
+.game3-world {
+    --world-color: #13c9df;
+
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-height: 100px;
+    padding: 11px 18px 11px 11px;
+    overflow: hidden;
+
+    background: linear-gradient(110deg, rgba(0,100,120,.25), rgba(16,29,33,.95));
+    border: 1px solid rgba(19,201,223,.2);
+    border-left: 3px solid var(--world-color);
+    transition: .25s ease;
+}
+
+.game3-world:hover {
+    border-color: var(--world-color);
+    transform: translateX(3px);
+    box-shadow: 0 0 20px rgba(0,160,185,.1);
+}
+
+/* ACT IMAGE */
+
+.game3-world-image {
+    width: 145px;
+    height: 78px;
+    flex-shrink: 0;
+    overflow: hidden;
+    border: 1px solid rgba(100,220,235,.2);
+}
+
+.game3-world-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .3s;
+}
+
+.game3-world:hover .game3-world-image img {
+    transform: scale(1.05);
+}
+
+/* ACT TEXT */
+
+.game3-world-info {
+    flex: 1;
+    min-width: 0;
+    position: relative;
+    z-index: 1;
+}
+
+.game3-world-label {
+    display: block;
+    color: var(--world-color);
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 1.4px;
+    margin-bottom: 5px;
+}
+
+.game3-world-info h3 {
+    color: white;
+    font-size: 20px;
+    font-weight: 950;
+    letter-spacing: .5px;
+    margin: 0 0 4px;
+}
+
+.game3-world-info p {
+    color: #91a4a9;
+    font-size: 11px;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.game3-world-number {
+    color: var(--world-color);
+    font-size: 27px;
+    font-weight: 950;
+    opacity: .65;
+}
+
+/* ACT 01 */
+
+.game3-world-main {
+    --world-color: #13c9df;
+
+    background: linear-gradient(
+        110deg,
+        #073c48 0%,
+        #102b32 45%,
+        #151e21 100%
+    );
+}
+
+/* ACT 02 - COMING SOON */
+
+.game3-world-coming {
+    --world-color: #637d84;
+
+    background: linear-gradient(
+        110deg,
+        #1c292d 0%,
+        #192226 50%,
+        #171d20 100%
+    );
+
+    border-color: rgba(120,160,170,.12);
+    border-left-color: #536a70;
+    opacity: .8;
+}
+
+.game3-coming-image {
+    width: 145px;
+    height: 78px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+        radial-gradient(circle, rgba(30,115,130,.2), transparent 70%),
+        #111c20;
+
+    border: 1px solid rgba(120,170,180,.15);
+}
+
+.game3-coming-image i {
+    color: #65858c;
+    font-size: 25px;
+}
+
+.game3-world-coming .game3-world-info h3 {
+    color: #9baeb2;
+    font-size: 17px;
+    letter-spacing: 1px;
+}
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+.game3-sidebar {
+    width: 100%;
+    min-width: 0;
+    background: #172023;
+    border: 1px solid rgba(70,200,220,.16);
+    overflow: hidden;
+    box-shadow: 0 12px 40px rgba(0,0,0,.2);
+}
+
+/* ARTWORK KEEPS ITS ORIGINAL PROPORTIONS */
+
+.game3-cover {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: unset;
+}
+
+/* SIDEBAR CONTENT */
+
+.game3-sidebar-content {
+    padding: 17px;
+}
+
+.game3-sidebar-content > h2 {
+    font-size: 20px;
+    font-weight: 950;
+    letter-spacing: .5px;
+    margin: 0 0 8px;
+}
+
+.game3-sidebar-summary {
+    color: #9baeb2;
+    font-size: 12px;
+    line-height: 1.7;
+    margin: 0 0 15px;
+}
+
+/* DEVELOPMENT STATUS */
+
+.game3-status {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 11px;
+    margin-bottom: 9px;
+
+    background: rgba(0,160,180,.1);
+    border: 1px solid rgba(19,201,223,.2);
+    color: var(--lex3-light);
+    font-size: 10px;
+    letter-spacing: 1.2px;
+}
+
+.game3-status-dot {
+    width: 7px;
+    height: 7px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #13c9df;
+    box-shadow: 0 0 9px rgba(19,201,223,.7);
+}
+
+/* DETAILS */
+
+.game3-detail {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 0;
+    border-top: 1px solid rgba(130,190,200,.13);
+    font-size: 12px;
+}
+
+.game3-detail > span {
+    color: #758b91;
+}
+
+.game3-detail > strong {
+    color: #e2edef;
+    text-align: right;
+}
+
+.game3-platforms {
+    display: flex;
+    gap: 12px;
+    font-size: 20px;
+}
+
+.game3-platforms i {
+    color: #d3e2e5;
+    transition: color .2s;
+}
+
+.game3-platforms i:hover {
+    color: var(--lex3-bright);
+}
+
+/* DOWNLOAD */
+
+.game3-download {
+    display: block;
+    padding: 14px;
+    margin-top: 16px;
+    text-align: center;
+    text-decoration: none;
+
+    background: linear-gradient(110deg, #087d91, #079fb5);
+    color: white;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 1px;
+
+    border: 1px solid rgba(90,225,240,.25);
+    box-shadow: 0 5px 20px rgba(0,130,155,.15);
+    transition: .2s;
+}
+
+.game3-download i {
+    margin-right: 7px;
+}
+
+.game3-download:hover {
+    filter: brightness(1.2);
+    box-shadow: 0 5px 24px rgba(0,190,215,.25);
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1050px) {
+
+    .game3-page {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .game3-layout {
+        grid-template-columns: minmax(0, 1fr) 270px;
+        gap: 18px;
+    }
+
+}
+
+@media (max-width: 750px) {
+
+    .game3-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .game3-sidebar {
+        max-width: 100%;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .game3-world {
+        gap: 11px;
+        min-height: 85px;
+        padding: 9px;
+    }
+
+    .game3-world-image,
+    .game3-coming-image {
+        width: 105px;
+        height: 62px;
+    }
+
+    .game3-world-info h3 {
+        font-size: 17px;
+    }
+
+    .game3-world-info p {
+        font-size: 10px;
+    }
+
+    .game3-world-number {
+        font-size: 21px;
+    }
+
+    .game3-world-count {
+        font-size: 8px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .game3-page {
+        padding-left: 4%;
+        padding-right: 4%;
+    }
+
+    .game3-world-image,
+    .game3-coming-image {
+        width: 82px;
+        height: 55px;
+    }
+
+    .game3-world-number {
+        font-size: 18px;
+    }
+
+    .game3-section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}
