@@ -510,23 +510,59 @@ nav ul {
     font-size: 14px;
 }
 
+/* GAME INFO BUTTONS */
+
+.game-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+}
+
 .game-button {
-    display: inline-block;
-    margin-top: 18px;
-    padding: 13px 20px;
-    border: 1px solid #778aff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 21px;
     border-radius: 5px;
-    color: #aebaff;
     text-decoration: none;
     font-size: 11px;
     font-weight: 900;
     letter-spacing: 1px;
-    transition: 0.25s;
+    transition: 0.25s ease;
 }
 
-.game-button:hover {
+/* MORE INFO - SECONDARY */
+
+.game-button-info {
+    border: 1px solid rgba(130, 150, 255, 0.55);
+    background: rgba(130, 150, 255, 0.07);
+    color: #aebaff;
+}
+
+.game-button-info:hover {
+    background: rgba(130, 150, 255, 0.18);
+    border-color: #8296ff;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* PLAY - PRIMARY */
+
+.game-button-play {
+    border: 1px solid #8296ff;
     background: #8296ff;
     color: #090d19;
+    box-shadow: 0 4px 15px rgba(130, 150, 255, 0.15);
+}
+
+.game-button-play:hover {
+    background: #a4b2ff;
+    border-color: #a4b2ff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 22px rgba(130, 150, 255, 0.3);
 }
 
 
